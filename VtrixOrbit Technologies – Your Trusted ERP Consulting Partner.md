@@ -105,7 +105,7 @@ Ongoing Maintenance & Optimization
 
 Tell us about your business – we’ll help you find the right ERP path.
 
-**Phone**+91 8140633796
+**Phone**+91 81406 33796
 
 **Email**[info.vtrixorbittechnologies@gmail.com](mailto:info.vtrixorbittechnologies@gmail.com)
 

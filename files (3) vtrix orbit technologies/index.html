@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VtrixOrbit Technologies – Your Trusted ERP Consulting Partner</title>
+<meta name="claude:search" content="Marketing website for VtrixOrbit Technologies, an ERP consulting company in India. Shows services, industries, process and a contact form, with a 3D animated orbit hero and tilting cards. Looks like a modern dark-blue business landing page.">
+<meta name="description" content="ERP consulting, implementation, customization, integration, support and digital transformation by VtrixOrbit Technologies.">
+<link rel="icon" href="{{ url_for('static', filename='img/logo.png') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d1b3d;--blue:#2563eb;--cyan:#00b4db;--bg:#fff;--alt:#eff6ff;--card:#fff;--text:#1f2937;--muted:#64748b;--border:#e2e8f0;--head:#fff;--hl:#0d1b3d;--err:#c0392b;--ok:#12805c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08122b;--alt:#0b1a3b;--card:#10204a;--text:#e8edf8;--muted:#9db0e6;--border:#25376a;--head:#0d1b3d;--hl:#fff;--err:#ff7b6b;--ok:#4cd3a0}}
+:root[data-theme="dark"]{--bg:#08122b;--alt:#0b1a3b;--card:#10204a;--text:#e8edf8;--muted:#9db0e6;--border:#25376a;--head:#0d1b3d;--hl:#fff;--err:#ff7b6b;--ok:#4cd3a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(78px + env(safe-area-inset-top,0px))}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--head);z-index:49}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--head);border-bottom:1px solid var(--border)}
+header .wrap{height:70px;display:flex;align-items:center;justify-content:space-between}
+.lg{background:#fff;border-radius:10px;padding:3px 8px;display:flex}.lg img{height:50px;display:block}
+nav{display:flex;gap:20px;align-items:center}nav a{color:var(--hl);text-decoration:none;font-size:14px;font-weight:500}nav a:hover{color:var(--cyan)}
+.pill{background:var(--blue);color:#fff!important;padding:8px 18px;border-radius:999px}
+.bg{display:none;background:none;border:0;width:40px;height:40px;flex-direction:column;gap:5px;justify-content:center;align-items:center;cursor:pointer}.bg i{width:22px;height:2px;background:var(--hl);display:block}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0a1634,#12306b 70%,#1b4fc4);color:#fff;padding:76px 0 84px;perspective:1000px}
+#orbit{position:absolute;inset:0;width:100%;height:100%}
+.hg{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.eye{font-size:13px;letter-spacing:.18em;color:var(--cyan);font-weight:600;margin:0 0 12px}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;margin:0 0 16px}.hero h1 span{color:var(--cyan)}.hero p.l{color:#d6def5;max-width:540px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;background:var(--cyan);color:var(--navy);font:600 15px Poppins,sans-serif;text-decoration:none;margin:10px 10px 0 0;border:1px solid transparent;cursor:pointer}
+.btn.alt{background:transparent;color:#fff;border-color:#8298ce}
+.partner{margin-top:22px;font-size:14px;color:#d6def5}
+.float{background:#fff;border-radius:22px;padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.45);animation:fl 6s ease-in-out infinite}.float img{width:100%;display:block}
+@keyframes fl{0%,100%{transform:translateY(0) rotateY(-8deg)}50%{transform:translateY(-14px) rotateY(8deg)}}
+section{padding:72px 0}section.alt{background:var(--alt)}
+h2{font-size:clamp(24px,3.4vw,32px);color:var(--hl);margin:0 0 8px}.sub{color:var(--muted);margin:0 0 30px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;perspective:1000px}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-top:4px solid var(--blue);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;color:var(--hl)}.card p,.card ul{margin:0;color:var(--muted);font-size:14px}.card ul{padding-left:18px}
+.n{position:absolute;top:12px;right:18px;font-size:30px;font-weight:700;color:rgba(0,180,219,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:12px}.chips span{background:var(--card);border:1px solid var(--border);padding:9px 18px;border-radius:999px;font-size:14px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;counter-reset:s;perspective:1000px}
+.steps li{counter-increment:s;position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 16px 16px 62px;font-size:14px}
+.steps li:before{content:counter(s,decimal-leading-zero);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:600}
+.why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px}.why li{padding-left:28px;position:relative}.why li:before{content:"✓";position:absolute;left:0;color:var(--cyan);font-weight:700}
+.contact{background:linear-gradient(180deg,#0b1a3b,#071030);color:#e8edf8}.contact h2{color:#fff}.contact .sub{color:#b9c5ea}
+.cg{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.info{display:grid;gap:12px}.info div{background:#13234d;border-radius:12px;padding:14px 18px}.info b{display:block;font-size:12px;color:#9db0e6;font-weight:500;letter-spacing:.06em;text-transform:uppercase}.info a{color:var(--cyan);text-decoration:none}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.soc a{padding:10px 16px;border-radius:8px;background:#fff;color:var(--navy);text-decoration:none;font-size:13px;font-weight:700}.soc a:hover{background:var(--cyan)}
+form{background:var(--card);color:var(--text);border-radius:16px;padding:24px;border:1px solid var(--border)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.f{margin-bottom:14px}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:var(--text)}label i{color:var(--err);font-style:normal}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--cyan);outline-offset:1px}textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-9999px;opacity:0;width:1px;height:1px}
+form .btn{width:100%;margin:6px 0 0}.st{margin:12px 0 0;font-size:14px;min-height:20px}.st.err{color:var(--err)}.st.ok{color:var(--ok)}
+.eye2{font-size:13px;letter-spacing:.18em;color:var(--cyan);font-weight:600;margin:0 0 8px}.bdg{display:inline-block;vertical-align:middle;margin-left:10px;font-size:12px;font-weight:600;background:var(--blue);color:#fff;padding:4px 12px;border-radius:999px}.pchips{margin:28px 0 8px}.pg{margin-top:44px}.ph{color:var(--hl);font-size:22px;margin:0 0 8px}.pl{color:var(--blue);text-decoration:none;font-weight:500}
+footer{background:#050b20;color:#9db0e6;text-align:center;font-size:13px;padding:20px 0 calc(20px + env(safe-area-inset-bottom,0px))}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;text-decoration:none;font-weight:700;font-size:26px;box-shadow:0 10px 24px rgba(0,0,0,.3);z-index:60}
+.rv{opacity:0;transform:perspective(900px) rotateX(16deg) translateY(36px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}.rv.in.tl{transition:transform .15s ease}
+@media(max-width:820px){.hg,.cg{grid-template-columns:1fr}.float{max-width:300px}.bg{display:flex}
+nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--head);flex-direction:column;align-items:flex-start;padding:16px 20px;gap:14px;border-bottom:1px solid var(--border)}nav.open{display:flex}}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="lg" href="#home" aria-label="VtrixOrbit Technologies home"><img src="{{ url_for('static', filename='img/logo.png') }}" alt="VtrixOrbit Technologies logo"></a>
+<button class="bg" id="bg" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+<nav id="nav"><a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#process">Process</a><a href="#aasaan">Aasaan ERP</a><a href="#why">Why Us</a><a class="pill" href="#contact">Contact</a></nav></div></header>
+<main id="home">
+<section class="hero"><canvas id="orbit" aria-hidden="true"></canvas><div class="wrap hg"><div>
+<p class="eye">CONSULT • IMPLEMENT • INTEGRATE • OPTIMIZE</p>
+<h1>Empowering Businesses Through <span>Smart ERP Solutions</span></h1>
+<p class="l">Free your business from manual work through smart automation. End-to-end consulting, implementation, customization, integration, training and support, tailored to your business.</p>
+<a class="btn" href="#contact">Get in Touch</a><a class="btn alt" href="#services">Our Services</a>
+<p class="partner">🤝 <strong>Aasaan ERP</strong> is our partner</p></div>
+<div class="float"><img src="{{ url_for('static', filename='img/logo.png') }}" alt=""></div></div></section>
+
+<section id="about"><div class="wrap"><h2>About Us</h2><p class="sub">VtrixOrbit Technologies helps businesses streamline operations, improve productivity and accelerate digital transformation.</p>
+<div class="grid"><article class="card rv"><h3>Who We Are</h3><p>A customer-centric ERP consulting and technology solutions company with deep industry expertise, simplifying complex processes and enabling sustainable growth.</p></article>
+<article class="card rv"><h3>Our Vision</h3><p>To become a leading ERP consulting partner delivering innovative, reliable and value-driven solutions that empower businesses.</p></article>
+<article class="card rv"><h3>Our Mission</h3><ul><li>High-quality ERP consulting</li><li>Digital transformation through intelligent solutions</li><li>Long-term partnerships built on trust</li><li>Maximum operational efficiency</li></ul></article></div></div></section>
+
+<section id="services" class="alt"><div class="wrap"><h2>Our Services</h2><p class="sub">Comprehensive ERP services designed around your business needs.</p>
+<div class="grid"><article class="card rv"><span class="n">01</span><h3>ERP Consulting</h3><ul><li>Business Process Analysis</li><li>ERP Strategy &amp; Planning</li><li>ERP Selection &amp; Roadmap</li><li>Digital Transformation</li></ul></article>
+<article class="card rv"><span class="n">02</span><h3>ERP Implementation</h3><ul><li>End-to-End Deployment</li><li>System Configuration</li><li>Data Migration</li><li>User Acceptance Testing</li><li>Go-Live Support</li></ul></article>
+<article class="card rv"><span class="n">03</span><h3>ERP Customization</h3><ul><li>Custom Modules</li><li>Workflow Automation</li><li>Business-Specific Enhancements</li><li>Custom Reports &amp; Dashboards</li></ul></article>
+<article class="card rv"><span class="n">04</span><h3>Integration &amp; Support</h3><ul><li>CRM, Accounting, HRMS &amp; APIs</li><li>End-user Training</li><li>Maintenance &amp; Optimization</li><li>AMC System</li></ul></article></div></div></section>
+
+<section id="industries"><div class="wrap"><h2>Industries We Serve</h2><p class="sub">ERP solutions shaped by the needs of your sector.</p>
+<div class="chips"><span>Manufacturing</span><span>Trading &amp; Distribution</span><span>Retail</span><span>Healthcare</span><span>Education</span><span>Construction</span><span>Logistics &amp; Supply</span><span>Professional Services</span><span>SMEs</span></div></div></section>
+
+<section id="process" class="alt"><div class="wrap"><h2>Our Process</h2><p class="sub">A clear path from first conversation to long-term optimization.</p>
+<ol class="steps"><li class="rv">Business Requirement Analysis</li><li class="rv">Solution Design</li><li class="rv">ERP Implementation</li><li class="rv">Customization &amp; Integration</li><li class="rv">Testing &amp; Quality Assurance</li><li class="rv">User Training</li><li class="rv">Go-Live Support</li><li class="rv">Ongoing Maintenance &amp; Optimization</li></ol></div></section>
+
+<section id="aasaan" class="alt"><div class="wrap"><p class="eye2">OUR PARTNER</p><h2>Aasaan ERP <span class="bdg">Our Partner Product</span></h2><p class="sub"><strong>Aasaan ERP is our partner.</strong> We help you choose, set up and run Aasaan ERP for your business, from data migration and training to AMC and support.</p>
+<div class="grid"><article class="card rv"><span class="n">01</span><h3>Collection Management</h3><p>Keep client data, service history and communication organized in one place.</p></article>
+<article class="card rv"><span class="n">02</span><h3>Billing Management</h3><p>Create bills and invoices faster, with less manual work.</p></article>
+<article class="card rv"><span class="n">03</span><h3>Account Management</h3><p>Track accounts and payments with clear, up-to-date records.</p></article>
+<article class="card rv"><span class="n">04</span><h3>Resource Management</h3><p>Plan and manage your team and resources more efficiently.</p></article>
+<article class="card rv"><span class="n">05</span><h3>GPS Tracking</h3><p>Follow field activity and movement in real time.</p></article>
+<article class="card rv"><span class="n">06</span><h3>Vehicle Management</h3><p>Keep your vehicles and their usage under control.</p></article></div>
+<div class="chips pchips"><span>Web-based</span><span>On-premises option</span><span>Mobile app</span></div>
+<div class="cg pg"><div><h3 class="ph">Enquire about Aasaan ERP</h3><p class="sub">Ask for a demo, pricing or a customization discussion. Our team will reply shortly.</p><p class="sub">📞 <a class="pl" href="tel:+918140633796">+91 8140633796</a><br>✉️ <a class="pl" href="mailto:info.vtrixorbittechnologies@gmail.com">info.vtrixorbittechnologies@gmail.com</a></p></div>
+<form id="pf" novalidate><div class="row"><div class="f"><label for="pname">Name <i>*</i></label><input id="pname" name="name" autocomplete="name"></div><div class="f"><label for="pcompany">Company Name</label><input id="pcompany" name="company" autocomplete="organization"></div></div>
+<div class="row"><div class="f"><label for="pemail">Email ID <i>*</i></label><input id="pemail" name="email" type="email" autocomplete="email"></div><div class="f"><label for="pphone">Phone Number <i>*</i></label><input id="pphone" name="phone" type="tel" autocomplete="tel"></div></div>
+<div class="f"><label for="pint">I’m interested in</label><select id="pint" name="interest"><option>Product demo</option><option>Pricing details</option><option>Customization</option><option>Data migration</option><option>AMC &amp; support</option><option>Other</option></select></div>
+<div class="f"><label for="pmsg">Message <i>*</i></label><textarea id="pmsg" name="message" placeholder="Tell us about your business and what you need from Aasaan ERP"></textarea></div>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" id="psend" type="submit">Request Aasaan ERP Details</button><p class="st" id="pst" role="status"></p></form></div></div></section>
+
+<section id="why"><div class="wrap"><h2>Why Choose Us?</h2><p class="sub">Technology should simplify business, not complicate it.</p>
+<ul class="why"><li>Experienced ERP consultants</li><li>Tailor-made business solutions</li><li>Cost-effective implementation</li><li>Fast deployment methodology</li><li>Reliable technical support</li><li>Client-focused approach</li><li>Scalable, future-ready solutions</li><li>Commitment to quality and excellence</li></ul></div></section>
+
+<section id="contact" class="contact"><div class="wrap"><h2>Contact Us</h2><p class="sub">Tell us about your business – we’ll help you find the right ERP path.</p>
+<div class="cg"><div><div class="info"><div><b>Phone</b><a href="tel:+918140633796">+91 8140633796</a></div><div><b>Email</b><a href="mailto:info.vtrixorbittechnologies@gmail.com">info.vtrixorbittechnologies@gmail.com</a></div><div><b>Global Reach</b>India</div></div>
+<div class="soc"><a href="https://www.linkedin.com/in/vtrixorbit-technologies-b3134a418" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/share/1EB9XmMwfM/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/vtrixorbittechnologies/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://wa.me/918140633796?text=Hello%20VtrixOrbit%20Technologies%2C%20I%20would%20like%20to%20discuss%20an%20ERP%20requirement." target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
+<form id="f" novalidate><div class="row"><div class="f"><label for="name">Name <i>*</i></label><input id="name" name="name" autocomplete="name"></div><div class="f"><label for="company">Company Name</label><input id="company" name="company" autocomplete="organization"></div></div>
+<div class="row"><div class="f"><label for="email">Email ID <i>*</i></label><input id="email" name="email" type="email" autocomplete="email"></div><div class="f"><label for="phone">Phone Number <i>*</i></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div></div>
+<div class="f"><label for="category">Product Category</label><select id="category" name="category"><option value="">Select a category</option><option>ERP Implementation</option><option>AMC System</option><option>Maintenance</option><option>Data Migration</option><option>Software Analysis</option><option>Aasaan ERP</option><option>Other</option></select></div>
+<div class="f"><label for="message">Message <i>*</i></label><textarea id="message" name="message"></textarea></div>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" id="send" type="submit">Send Message</button><p class="st" id="st" role="status"></p></form></div></div></section>
+</main>
+<a class="wa" href="https://wa.me/918140633796?text=Hello%20VtrixOrbit%20Technologies%2C%20I%20would%20like%20to%20discuss%20an%20ERP%20requirement." target="_blank" rel="noopener noreferrer" aria-label="Chat with VtrixOrbit Technologies on WhatsApp">💬</a>
+<footer><div class="wrap">© 2026 VtrixOrbit Technologies. All rights reserved. · Your Trusted ERP Consulting Partner</div></footer>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var bg=$('#bg'),nav=$('#nav');bg.onclick=function(){bg.setAttribute('aria-expanded',nav.classList.toggle('open'))};nav.onclick=function(e){if(e.target.tagName=='A')nav.classList.remove('open')};
+/* scroll reveal + 3D tilt */
+var rv=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window&&!calm){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,i=[].indexOf.call(rv,el)%4;setTimeout(function(){el.classList.add('in')},i*90);io.unobserve(el)}})},{threshold:.15});rv.forEach(function(el){io.observe(el)})}else rv.forEach(function(el){el.classList.add('in')});
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!calm)rv.forEach(function(el){
+el.addEventListener('mousemove',function(e){if(!el.classList.contains('in'))return;var b=el.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;el.classList.add('tl');el.style.transform='perspective(800px) rotateY('+x*12+'deg) rotateX('+-y*12+'deg) translateZ(8px)'});
+el.addEventListener('mouseleave',function(){el.style.transform='';el.classList.remove('tl')})});
+/* 3D orbit canvas */
+var cv=$('#orbit'),ctx=cv.getContext('2d'),W,H,d=Math.min(devicePixelRatio||1,2),mx=0,my=0,tx=0,ty=0,t=0;
+var R=[{r:1,t:1.1,s:.35,n:3,c:'0,180,219'},{r:1.45,t:.55,s:-.22,n:4,c:'120,160,255'},{r:1.95,t:-.4,s:.14,n:5,c:'0,180,219'}];
+function size(){var b=cv.parentElement.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+function rot(x,y,z,a,b){var c=Math.cos(b),s=Math.sin(b),x1=x*c+z*s,z1=-x*s+z*c;c=Math.cos(a);s=Math.sin(a);return[x1,y*c-z1*s,y*s+z1*c]}
+function pr(q,cx,cy){var p=700/(700+q[2]);return{x:cx+q[0]*p,y:cy+q[1]*p,p:p}}
+function draw(){t+=calm?0:.008;tx+=(mx-tx)*.05;ty+=(my-ty)*.05;ctx.clearRect(0,0,W,H);
+var cx=W*(W>820?.72:.5),cy=H*.5,r=Math.min(W,H)*.24,g=ctx.createRadialGradient(cx,cy,0,cx,cy,r*1.1);g.addColorStop(0,'rgba(0,180,219,.55)');g.addColorStop(1,'rgba(0,180,219,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,r*1.1,0,7);ctx.fill();
+var k=ctx.createRadialGradient(cx-r*.08,cy-r*.08,2,cx,cy,r*.3);k.addColorStop(0,'#9be7ff');k.addColorStop(1,'#2563eb');ctx.fillStyle=k;ctx.beginPath();ctx.arc(cx,cy,r*.3,0,7);ctx.fill();
+R.forEach(function(o,i){var a=o.t+ty*.5,b=t*o.s*2+tx*.6;ctx.lineWidth=1.4;ctx.strokeStyle='rgba('+o.c+',.45)';ctx.beginPath();
+for(var j=0;j<=64;j++){var th=j/64*6.2832,p=pr(rot(Math.cos(th)*r*o.r,0,Math.sin(th)*r*o.r,a,b),cx,cy);j?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y)}ctx.stroke();
+for(var n=0;n<o.n;n++){var th2=t*o.s*3+n/o.n*6.2832+i,p2=pr(rot(Math.cos(th2)*r*o.r,0,Math.sin(th2)*r*o.r,a,b),cx,cy);ctx.fillStyle='rgba('+o.c+','+(.55+.4*p2.p)+')';ctx.beginPath();ctx.arc(p2.x,p2.y,3+5*p2.p,0,7);ctx.fill()}});
+if(!calm)requestAnimationFrame(draw)}
+addEventListener('resize',function(){size();if(calm)draw()});cv.parentElement.addEventListener('mousemove',function(e){var b=cv.getBoundingClientRect();mx=(e.clientX-b.left)/b.width-.5;my=(e.clientY-b.top)/b.height-.5});size();draw();
+/* enquiry form: posts to the Python backend if present, otherwise opens an email */
+var f=$('#f'),st=$('#st'),btn=$('#send'),MAIL='info.vtrixorbittechnologies@gmail.com';
+f.addEventListener('submit',function(e){e.preventDefault();st.className='st';var v={};new FormData(f).forEach(function(x,k){v[k]=String(x).trim()});
+if(v.website)return;
+if(!v.name||!v.email||!v.phone||!v.message){st.className='st err';st.textContent='Please fill in all required fields (*).';return}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)){st.className='st err';st.textContent='Please enter a valid email ID.';return}
+if(!/^[+()\-\s\d]{7,20}$/.test(v.phone)){st.className='st err';st.textContent='Please enter a valid phone number.';return}
+function viaMail(){var body='Name: '+v.name+'\nCompany: '+(v.company||'-')+'\nEmail: '+v.email+'\nPhone: '+v.phone+'\nCategory: '+(v.category||'-')+'\n\nMessage:\n'+v.message;
+st.className='st ok';st.textContent='Opening your email app to send the enquiry…';location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Enquiry from '+v.name)+'&body='+encodeURIComponent(body)}
+btn.disabled=true;
+fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(v)}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
+.then(function(x){if(x.ok){f.reset();st.className='st ok'}else st.className='st err';st.textContent=x.j.message||'Something went wrong.'}).catch(viaMail).finally(function(){btn.disabled=false})});
+})();
+</script>
+<script>
+(function(){
+var f=document.getElementById('pf'),st=document.getElementById('pst'),btn=document.getElementById('psend'),MAIL='info.vtrixorbittechnologies@gmail.com';
+f.addEventListener('submit',function(e){e.preventDefault();st.className='st';var v={};new FormData(f).forEach(function(x,k){v[k]=String(x).trim()});
+if(v.website)return;
+if(!v.name||!v.email||!v.phone||!v.message){st.className='st err';st.textContent='Please fill in all required fields (*).';return}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)){st.className='st err';st.textContent='Please enter a valid email ID.';return}
+if(!/^[+()\-\s\d]{7,20}$/.test(v.phone)){st.className='st err';st.textContent='Please enter a valid phone number.';return}
+var payload={name:v.name,company:v.company,email:v.email,phone:v.phone,category:'Aasaan ERP',message:'Interested in: '+v.interest+'\n\n'+v.message};
+function viaMail(){var body='Aasaan ERP enquiry\nName: '+v.name+'\nCompany: '+(v.company||'-')+'\nEmail: '+v.email+'\nPhone: '+v.phone+'\nInterested in: '+v.interest+'\n\nMessage:\n'+v.message;
+st.className='st ok';st.textContent='Opening your email app to send the enquiry…';location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Aasaan ERP enquiry from '+v.name)+'&body='+encodeURIComponent(body)}
+btn.disabled=true;
+fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j}})})
+.then(function(x){if(x.ok){f.reset();st.className='st ok'}else st.className='st err';st.textContent=x.j.message||'Something went wrong.'}).catch(viaMail).finally(function(){btn.disabled=false})});
+})();
+</script>
+</body>
+</html>

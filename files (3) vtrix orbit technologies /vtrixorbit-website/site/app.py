@@ -169,7 +169,7 @@ def api_contact():
         return jsonify(ok=False, errors=errs, message="Please fix the highlighted fields."), 400
     ip = request.remote_addr or "?"
     if rate_limited(ip):
-        return jsonify(ok=False, message="Too many enquiries from your network. Please try again later "
+        return jsonify(ok=False, message="Too many enquiries from your network. Please try again later"
                                          f"or email {COMPANY['email']}."), 429
     row["ip"] = ip
     with db() as con:

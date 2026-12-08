@@ -47,16 +47,16 @@ SERVICES = [
      "items": ["Business Process Analysis", "ERP Strategy & Planning", "ERP Selection & Roadmap", "Digital Transformation"]},
     {"title": "ERP Implementation", "icon": "02",
      "items": ["End-to-End Deployment", "System Configuration", "Data Migration", "User Acceptance Testing", "Go-Live Support"]},
-    {"title": "ERP Customization", "icon": "03",
+    {"title": "ERP Customisation", "icon": "03",
      "items": ["Custom Modules", "Workflow Automation", "Business-Specific Enhancements", "Custom Reports & Dashboards"]},
     {"title": "Integration & Support", "icon": "04",
-     "items": ["CRM, Accounting, HRMS & APIs", "End-user Training", "Maintenance & Optimization", "AMC System"]},
+     "items": ["CRM, Accounting, HRMS & APIs", "End-user Training", "Maintenance & Optimisation", "AMC System"]},
 ]
 INDUSTRIES = ["Manufacturing", "Trading & Distribution", "Retail", "Healthcare", "Education",
               "Construction", "Logistics & Supply", "Professional Services", "SMEs"]
 PROCESS = ["Business Requirement Analysis", "Solution Design", "ERP Implementation",
-           "Customization & Integration", "Testing & Quality Assurance", "User Training",
-           "Go-Live Support", "Ongoing Maintenance & Optimization"]
+           "Customisation & Integration", "Testing & Quality Assurance", "User Training",
+           "Go-Live Support", "Ongoing Maintenance & Optimisation"]
 WHY = ["Experienced ERP consultants", "Tailor-made business solutions", "Cost-effective implementation",
        "Fast deployment methodology", "Reliable technical support", "Client-focused approach",
        "Scalable, future-ready solutions", "Commitment to quality and excellence"]
@@ -169,7 +169,7 @@ def api_contact():
         return jsonify(ok=False, errors=errs, message="Please fix the highlighted fields."), 400
     ip = request.remote_addr or "?"
     if rate_limited(ip):
-        return jsonify(ok=False, message="Too many enquiries from your network. Please try again later "
+        return jsonify(ok=False, message="Too many enquiries from your network. Please try again later"
                                          f"or email {COMPANY['email']}."), 429
     row["ip"] = ip
     with db() as con:
